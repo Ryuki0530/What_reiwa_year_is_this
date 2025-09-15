@@ -1,0 +1,10 @@
+What Reiwa Year Is This - NOTICE
+
+This software is distributed under the MIT License. See LICENSE.
+
+Third-Party Notices:
+- pystray (LGPL-3.0-only) — https://github.com/moses-palmer/pystray
+- Pillow (HPND/PIL License) — https://github.com/python-pillow/Pillow
+
+If this software is distributed in binary form:
+- Ensure compliance with LGPL-3.0 for pystray. Either provide a way for users to replace the library or provide access to the corresponding source code per the license terms.
